@@ -70,9 +70,10 @@ const calculator = {
   }
 };
 
-// --- Execution & Testing ---
+// Execution & Testing
 
 // Perform various operations
+// Calling the function
 calculator.add(15, 10);      // 15 + 10 = 25
 calculator.subtract(50, 25); // 50 - 25 = 25
 calculator.multiply(6, 7);   // 6 * 7 = 42
